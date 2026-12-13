@@ -36,4 +36,13 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+
+  <!-- blog:start -->
+  <url>
+    <loc>https://pivotct.com.au/blog/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- blog:end -->
 </urlset>

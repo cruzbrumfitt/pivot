@@ -1,0 +1,13 @@
+{
+  "name": "pivot-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "blog:build": "node scripts/build-blog.mjs",
+    "blog:sample": "node scripts/build-blog.mjs --sample",
+    "preview": "npx --yes serve . -l 4173"
+  },
+  "dependencies": {
+    "@portabletext/to-html": "^2.0.14"
+  }
+}
