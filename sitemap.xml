@@ -40,13 +40,43 @@
   <!-- blog:start -->
   <url>
     <loc>https://pivotct.com.au/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pivotct.com.au/blog/test/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://pivotct.com.au/blog/what-to-expect-at-your-first-counselling-session/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pivotct.com.au/blog/five-ways-to-support-someone-who-is-grieving/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pivotct.com.au/blog/small-habits-that-can-ease-everyday-anxiety/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pivotct.com.au/blog/keeping-your-relationship-strong-through-busy-seasons/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pivotct.com.au/blog/why-supervision-matters-for-counsellors/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pivotct.com.au/blog/when-family-life-feels-stuck-ideas-for-a-fresh-start/</loc>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
