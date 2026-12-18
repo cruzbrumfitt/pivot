@@ -50,29 +50,5 @@
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
-  <url>
-    <loc>https://pivotct.com.au/blog/what-to-expect-at-your-first-counselling-session/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://pivotct.com.au/blog/keeping-your-relationship-strong-through-busy-seasons/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://pivotct.com.au/blog/why-supervision-matters-for-counsellors/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://pivotct.com.au/blog/when-family-life-feels-stuck-ideas-for-a-fresh-start/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
   <!-- blog:end -->
 </urlset>
